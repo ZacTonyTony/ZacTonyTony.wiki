@@ -1,21 +1,21 @@
 # VirtualBox 5.1 on Fedora 24/23, CentOS/RHEL 7.2/6.8/5.11
-## 1.Change to root User
+## 1.切换到root用户
 ```sh
 su -
-## OR ##
+## 或者 ##
 sudo -i
 ```
-## 2.Install Fedora or RHEL Repo Files
+
+## 2.安装Fedora or RHEL virtualbox 软件源
 ```sh
 cd /etc/yum.repos.d/
- 
 ## Fedora 24/23/22/21/20/19/18/17/16 users
 wget http://download.virtualbox.org/virtualbox/rpm/fedora/virtualbox.repo
- 
 ## CentOS 7.2/6.8/5.11 and Red Hat (RHEL) 7.2/6.8/5.11 users
 wget http://download.virtualbox.org/virtualbox/rpm/rhel/virtualbox.repo
 ```
-## 3.Update latest packages and check your kernel version
+
+## 3.更新软件和检查内核版本
 ```sh
 ## Fedora 24/23/22 ##
 dnf update
